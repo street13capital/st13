@@ -15,7 +15,7 @@ The package works by identifying clusters of weekly closing prices that are stat
 
 More on how this project came about and commentary on MSFT sample chart at this [LinkedIn post](https://www.linkedin.com/posts/kensoh_ive-just-published-the-beta-version-of-st13-share-7491391742349369344-guBe/). Further examples at this [LinkedIn newsletter](https://www.linkedin.com/pulse/technical-analysis-62-st13-python-packages-take-btcusd-ken-soh-sysyc) where I applied st13 package to out-of-sample financial assets not used during its development, namely BTCUSD, KC1!, USDJPY, BYND, KOSPI. Its views look reasonable to me.
 
-Right now the code is used in [Risk 13 trading and risk engine](https://github.com/street13capital/risk13), on detecting key levels and avoiding opening positions near it. Because many players will fight over key levels for the huge profit potential, price movements could be choppier near key levels and harder to navigate than usual.
+Right now the code is used in [Risk 13 trading risk engine](https://github.com/street13capital/risk13), on detecting key levels and avoiding opening positions near them. Because many players will fight over key levels for the huge profit potential, price movements could be choppier near key levels and harder to navigate than usual.
 
 ![png](https://raw.githubusercontent.com/street13capital/st13/refs/heads/main/sample.png)
 
